@@ -1,0 +1,235 @@
+/* ═══════════════════════════════════════
+   ARTICLES PAGE STYLES
+   ═══════════════════════════════════════ */
+
+/* ───── PAGE HERO ───── */
+.page-hero {
+  background: linear-gradient(135deg, var(--dark) 0%, #1a1a2e 40%, #16213e 100%);
+  padding: 120px 2rem 80px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  margin-top: 70px;
+}
+
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 80% 50%, rgba(214,40,40,0.18) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 20% 60%, rgba(26,58,107,0.3) 0%, transparent 60%);
+  z-index: 1;
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.page-hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.page-hero p {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.8;
+}
+
+/* ───── ARTICLES MAIN ───── */
+.articles-main {
+  background: var(--light);
+  padding: 60px 2rem;
+}
+
+.articles-filter {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: var(--white);
+  border: 2px solid #E5E7EB;
+  color: var(--dark);
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-family: 'Vazirmatn', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.filter-btn.active {
+  background: var(--red);
+  color: var(--white);
+  border-color: var(--red);
+}
+
+/* ───── ARTICLES LIST ───── */
+.articles-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.article-full {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.article-full:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.article-header {
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--light);
+  padding-bottom: 1rem;
+}
+
+.article-header h2 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--dark);
+  margin-bottom: 0.8rem;
+  line-height: 1.4;
+}
+
+.article-meta {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+.article-date,
+.article-author {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.article-content {
+  margin: 1.5rem 0;
+  line-height: 1.9;
+  color: var(--gray);
+}
+
+.article-content p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.article-content h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-top: 1.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.article-content ul {
+  list-style: none;
+  margin-bottom: 1rem;
+  padding-right: 0;
+}
+
+.article-content li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.article-content li::before {
+  content: '✓';
+  color: var(--red);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.read-more {
+  display: inline-block;
+  color: var(--red);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  transition: all 0.2s;
+}
+
+.read-more:hover {
+  gap: 8px;
+  letter-spacing: 0.5px;
+}
+
+/* ───── RESPONSIVE ───── */
+@media (max-width: 900px) {
+  .articles-filter {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-btn {
+    width: 100%;
+  }
+
+  .article-full {
+    padding: 1.5rem;
+  }
+
+  .article-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .article-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-hero {
+    padding: 100px 1.5rem 60px;
+  }
+
+  .article-full {
+    padding: 1rem;
+  }
+
+  .article-header h2 {
+    font-size: 1.2rem;
+  }
+
+  .article-content p,
+  .article-content li {
+    font-size: 0.9rem;
+  }
+
+  .article-content h3 {
+    font-size: 1rem;
+  }
+}

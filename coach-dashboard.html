@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پنل مربیان - Mahan FC</title>
+    <link rel="stylesheet" href="../css/style-v2.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <div class="sidebar">
+            <h3>Mahan FC</h3>
+            <p style="font-size:12px; margin-bottom:20px; color:#bdc3c7;">مدیریت مربیان</p>
+            <a href="#" class="active">مدیریت بازیکنان</a>
+            <a href="#">تیم ها و رده ها</a>
+            <a href="login.html" style="background:#c0392b; margin-top:50px;">خروج</a>
+        </div>
+        
+        <div class="main-content">
+            <div class="header-bar">
+                <h2>داشبورد مدیریت مربیان 📋</h2>
+                <div>پروژه: <strong style="color:#27ae60;">fcmahan-bnd1402</strong></div>
+            </div>
+            
+            <div class="card">
+                <h3>افزودن بازیکن جدید توسط مربی</h3>
+                <form id="addPlayerForm" style="display:flex; flex-wrap:wrap; gap:15px; margin-top:15px;">
+                    <input type="text" placeholder="نام بازیکن" style="flex:1; padding:10px;" required>
+                    <input type="email" placeholder="ایمیل" style="flex:1; padding:10px;" required>
+                    <input type="number" placeholder="سن" style="width:80px; padding:10px;" required>
+                    <select style="flex:1; padding:10px;" required>
+                        <option value="u10">زیر 10 سال</option>
+                        <option value="u14">زیر 14 سال</option>
+                        <option value="u17">زیر 17 سال</option>
+                    </select>
+                    <button type="submit" class="btn" style="width:auto; padding:10px 20px;">+ افزودن</button>
+                </form>
+            </div>
+            
+            <div class="card">
+                <h3>لیست کل بازیکنان ثبت نام شده</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>نام بازیکن</th>
+                            <th>ایمیل</th>
+                            <th>سن</th>
+                            <th>رده سنی</th>
+                            <th>عملیات مدیریت</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>آکو محمدی</td>
+                            <td>ako@mail.com</td>
+                            <td>14</td>
+                            <td>زیر 14 سال</td>
+                            <td class="action-btns">
+                                <button class="edit-btn">ویرایش ✏️</button>
+                                <button class="delete-btn">حذف ❌</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>علی احمدی</td>
+                            <td>ali@mail.com</td>
+                            <td>9</td>
+                            <td>زیر 10 سال</td>
+                            <td class="action-btns">
+                                <button class="edit-btn">ویرایش ✏️</button>
+                                <button class="delete-btn">حذف ❌</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
